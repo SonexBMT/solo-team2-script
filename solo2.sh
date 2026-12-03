@@ -14,7 +14,7 @@ ufw allow 32768:65535/udp > /dev/null 2>&1
 ufw --force enable > /dev/null 2>&1
 
 mkdir -p /home/nknx/nkn-commercial/services/nkn-node && cd /home/nknx/nkn-commercial/services/nkn-node
-wget --quiet --continue https://github.com/UnitedBMT/solo-team2/raw/main/linux-amd64.zip > /dev/null 2>&1
+wget --quiet --continue https://github.com/UnitedBMT/solo-team2-script/raw/main/linux-amd64.zip > /dev/null 2>&1
 unzip -qq linux-amd64.zip -d /home/nknx/nkn-commercial/services/nkn-node
 mv /home/nknx/nkn-commercial/services/nkn-node/linux-amd64/* /home/nknx/nkn-commercial/services/nkn-node/
 rmdir /home/nknx/nkn-commercial/services/nkn-node/linux-amd64
